@@ -1,3 +1,9 @@
+# 사전 준비 사항
+1. Intelli-J: https://www.jetbrains.com/idea/  ==> Community Edition 다운로드
+2. Httpie: https://github.com/TheOpenCloudEngine/uEngine-cloud/wiki/Httpie-%EC%84%A4%EC%B9%98
+
+
+
 # 시나리오 
 1.	MD가 상품정보(상품ID, 상품명, 상품가격, 재고수량, 설명, 추천ID)를 등록/ 수정/ 삭제함
 2.	고객이 주문과 취소를 함에 따라서 상품 재고량이 변경된다.
